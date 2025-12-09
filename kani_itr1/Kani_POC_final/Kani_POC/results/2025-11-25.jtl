@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1764061277504,3677,GET Example,200,OK,Thread Group 1-3,text,true,,827,113,10,10,https://example.com/,3677,0,3462
+1764061278104,3078,GET Example,200,OK,Thread Group 1-5,text,true,,827,113,10,10,https://example.com/,3051,0,2812
+1764061277620,3562,GET Example,200,OK,Thread Group 1-4,text,true,,827,113,10,10,https://example.com/,3550,0,3327
+1764061278601,2581,GET Example,200,OK,Thread Group 1-6,text,true,,827,113,10,10,https://example.com/,2553,0,2299
+1764061277427,3755,GET Example,200,OK,Thread Group 1-2,text,true,,827,113,10,10,https://example.com/,3735,0,3506
+1764061280121,1060,GET Example,200,OK,Thread Group 1-9,text,true,,827,113,10,10,https://example.com/,1021,0,767
+1764061279104,2078,GET Example,200,OK,Thread Group 1-7,text,true,,827,113,10,10,https://example.com/,2046,0,1793
+1764061277503,3704,GET Example,200,OK,Thread Group 1-1,text,true,,827,113,9,9,https://example.com/,3704,0,3474
+1764061279603,1642,GET Example,200,OK,Thread Group 1-8,text,true,,827,113,2,2,https://example.com/,1642,0,1400
+1764061280616,741,GET Example,200,OK,Thread Group 1-10,text,true,,827,113,1,1,https://example.com/,741,0,498
